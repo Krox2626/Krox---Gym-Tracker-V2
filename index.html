@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+  <!-- ─────────────────────────────
+       CONFIGURATION GÉNÉRALE
+  ───────────────────────────── -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>KroX — Gym Tracker</title>
+
+  <!-- ─────────────────────────────
+       PWA
+  ───────────────────────────── -->
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="apple-touch-icon" href="icone.png">
+
+  <!-- ─────────────────────────────
+       POLICES
+  ───────────────────────────── -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- ─────────────────────────────
+       CHART.JS
+  ───────────────────────────── -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+
+  <!-- ─────────────────────────────
+       CSS PRINCIPAL
+  ───────────────────────────── -->
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- ─────────────────────────────
+       SPLASH SCREEN
+  ───────────────────────────── -->
+
+  <section class="splash" id="screen-splash">
+    <h1>KroX</h1>
+  </section>
+
+  <!-- ─────────────────────────────
+       SÉLECTION DES PROFILS
+  ───────────────────────────── -->
+
+  <section class="profile-screen hidden" id="screen-profile">
+    <div class="profile-card" onclick="selectProfile('thomas')">
+      Thomas
+    </div>
+
+    <div class="profile-card" onclick="selectProfile('mischa')">
+      Mischa
+    </div>
+  </section>
+
+</html>

@@ -1,0 +1,175 @@
+/* ─────────────────────────────
+   VARIABLES GLOBALES
+───────────────────────────── */
+
+:root {
+
+  --thomas:#DC143C;
+  --thomas-dim:rgba(220,20,60,0.12);
+
+  --mischa:#D63EBC;
+  --mischa-dim:rgba(214,62,188,0.12);
+
+  --accent:#DC143C;
+
+  --bg:#f4f3f0;
+  --bg2:#eceae6;
+  --bg3:#e0deda;
+
+  --card:#ffffff;
+  --border:#dddbd6;
+
+  --text:#111111;
+  --text2:#666666;
+  --text3:#aaaaaa;
+
+  --shadow:rgba(0,0,0,0.06);
+
+  --green:#16a34a;
+  --red:#DC143C;
+}
+
+/* ─────────────────────────────
+   MODE SOMBRE
+───────────────────────────── */
+
+[data-theme="dark"] {
+
+  --bg:#0e0e0e;
+  --bg2:#1a1a1a;
+  --bg3:#252525;
+
+  --card:#181818;
+  --border:#2a2a2a;
+
+  --text:#efefef;
+  --text2:#888888;
+  --text3:#444444;
+
+  --shadow:rgba(0,0,0,0.4);
+}
+
+/* ─────────────────────────────
+   RESET GLOBAL
+───────────────────────────── */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  -webkit-tap-highlight-color:transparent;
+}
+
+/* ─────────────────────────────
+   BASE DU SITE
+───────────────────────────── */
+
+html{
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+
+body{
+  font-family:'Syne',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  min-height:100vh;
+  transition:background .3s,color .3s;
+}
+
+/* ─────────────────────────────
+   SPLASH SCREEN
+───────────────────────────── */
+
+.splash{
+  position:fixed;
+  inset:0;
+  z-index:500;
+  display:flex;
+  flex-direction:column;
+}
+
+/* ─────────────────────────────
+   PROFILS
+───────────────────────────── */
+
+.profile-card{
+  border-radius:18px;
+  cursor:pointer;
+  overflow:hidden;
+}
+
+/* ─────────────────────────────
+   TOPBAR
+───────────────────────────── */
+
+.topbar{
+  ...
+}
+
+/* ─────────────────────────────
+   SÉANCES
+───────────────────────────── */
+
+.session-card{
+  ...
+}
+
+/* ─────────────────────────────
+   EXERCICES
+───────────────────────────── */
+
+.exo-card{
+  background:var(--card);
+  border-radius:14px;
+  border:1px solid var(--border);
+}
+
+/* ─────────────────────────────
+   INPUTS
+───────────────────────────── */
+
+.input-field{
+  ...
+}
+
+/* ─────────────────────────────
+   TIMER
+───────────────────────────── */
+
+.timer{
+  ...
+}
+
+/* ─────────────────────────────
+   HISTORIQUE
+───────────────────────────── */
+
+.history-card{
+  ...
+}
+
+/* ─────────────────────────────
+   GRAPHIQUES
+───────────────────────────── */
+
+.chart-wrap{
+  ...
+}
+
+/* ─────────────────────────────
+   NAVIGATION BASSE
+───────────────────────────── */
+
+.bottom-nav{
+  ...
+}
+
+/* ─────────────────────────────
+   MODALES
+───────────────────────────── */
+
+.modal-overlay{
+  
+}
